@@ -1,0 +1,13 @@
+[project]
+name = "dtxgenerator"
+version = "0.1.0"
+description = "Deterministic DTXMania BPM variant generator with optional full-song audio conversion"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "PyYAML>=6.0.2",
+]
+
+[project.scripts]
+dtxgen = "main:main"
+dtxgen-full-song = "main_full_song:main"

@@ -1,0 +1,20 @@
+song:
+  title: "Example Song"
+
+bpm:
+  original: 180
+  target_min: 120
+  step: 5
+
+dlevel:
+  original: 900
+  minimum: 100
+
+output:
+  root_dir: "./output"
+
+full_song:
+  enabled: false
+  source_dir: "full song"
+  bgm_filename: "bgm_d.ogg"
+  output_folder_name: "Example Song"

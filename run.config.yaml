@@ -1,0 +1,4 @@
+execution:
+  project_root: "./Example Song"
+  app_config: "./example.config.yaml"
+  log_level: "INFO"
